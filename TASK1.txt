@@ -1,0 +1,23 @@
+import tkinter as tk
+from tkinter import messagebox
+
+def say_hello():
+    messagebox.showinfo("Message", "Hello!")
+
+def say_goodbye():
+    messagebox.showinfo("Message", "Goodbye!")
+# Create the main window
+window = tk.Tk()
+window.title("Simple GUI")
+window.geometry("300x200")
+
+# Create buttons
+hello_button = tk.Button(window, text="Say Hello", width=15, command=say_hello)
+goodbye_button = tk.Button(window, text="Say Goodbye", width=15, command=say_goodbye)
+
+# Place buttons on the window
+hello_button.pack(pady=10)
+goodbye_button.pack(pady=10)
+
+# Start the GUI loop
+window.mainloop()
